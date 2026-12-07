@@ -58,8 +58,8 @@
 ### 1. Clone โปรเจกต์
 
 ```bash
-git clone https://github.com/ItKin99/SmartThermo.git
-cd SmartThermo
+git clone https://github.com/0xHx99/SmartThermhoo.git
+cd SmartThermhoo
 ```
 
 ถ้าดาวน์โหลดเป็น ZIP ให้แตกไฟล์แล้ว `cd` เข้าโฟลเดอร์ที่มี `package.json`
@@ -113,7 +113,7 @@ npm run preview
 ## โครงสร้างโปรเจกต์
 
 ```
-SmartThermo/
+SmartThermhoo/
 ├── public/
 │   ├── _redirects               # SPA fallback สำหรับ Cloudflare Pages
 │   └── mockServiceWorker.js     # worker ของ MSW (ต้อง commit ขึ้น git)
